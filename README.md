@@ -4,7 +4,7 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Descargar para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/latest/download/Instalar.exe)** · [Novedades](https://github.com/KrynexNoxis/XLZ-Browser/releases) · [Guía de uso](GUIA.md)
+**[Descargar para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/latest/download/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Novedades](https://github.com/KrynexNoxis/XLZ-Browser/releases) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
 > La descarga estable **0.13.4** usa Chromium 159.0.8154.58. Google publicó [correcciones de seguridad posteriores](#antes-de-usarlo-como-navegador-principal). La actualización del motor está en pruebas.
