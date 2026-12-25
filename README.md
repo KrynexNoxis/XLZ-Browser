@@ -4,14 +4,16 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Sitio oficial](https://xlz-browser.pages.dev/)** · [Estado de la descarga](https://xlz-browser.pages.dev/#descargar) · [Guía de uso](GUIA.md)
+**[Descargar XLZ Browser 0.14.0 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.0/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
-> **Descargas suspendidas por seguridad.** Retiramos los instaladores hasta la 0.13.4 inclusive porque les faltan [correcciones de Chromium](#antes-de-usarlo-como-navegador-principal). Usa un navegador actualizado mientras probamos la 0.14.0.
+> **Actualiza si tienes la 0.13.4 o una anterior.** La 0.14.0 incorpora un motor más reciente y conserva los perfiles. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.0) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.0/SHA256SUMS.txt)
 
 ![Nueva pestaña con el reloj, la búsqueda de Google y los accesos directos sobre el fondo del Porsche](vista.jpg)
 
-## En desarrollo · XLZ Browser 0.14.0
+## Novedades de XLZ Browser 0.14.0
+
+La nueva pestaña carga el fondo 4K solo cuando la pantalla lo necesita. El menú de Proton prepara sus accesos al abrirlo. La sincronización evita volver a leer el árbol de favoritos si ya conoce todos los enlaces del otro equipo.
 
 Compilé [XLZ-Chromium 159.0.8154.112 desde las fuentes](https://github.com/KrynexNoxis/XLZ-Chromium/actions/runs/50823524382) y probé el cambio de motor con perfiles temporales. Google y DuckDuckGo recuperaron sus pestañas, favoritos y cookies de prueba. También comprobé que uBlock Origin completo sigue bloqueando anuncios.
 
@@ -35,7 +37,7 @@ Si ocultas el fondo, el navegador evita preparar la imagen para mostrarla. Si ed
 
 ## Instalación y actualizaciones
 
-No hay un instalador estable disponible. Evita las copias de terceros. Si ya usas XLZ, la retirada no afecta a tus perfiles. El actualizador puede mostrar un error de consulta hasta la próxima publicación.
+Descarga `Instalar.exe`, comprueba la suma SHA-256 y elige **Guardar y abrir**. Si ya tienes XLZ, guarda tu trabajo, cierra el navegador y selecciona **Reinstalar**. Para volver al panel escribe `chrome://settings/#navegador`.
 
 Si vienes de **Navegador local**, elige **Reinstalar**. La aplicación ahora se llama XLZ Browser y usa el icono del ojo. Los perfiles siguen en la misma carpeta.
 
@@ -43,19 +45,19 @@ Si vienes de **Navegador local**, elige **Reinstalar**. La aplicación ahora se 
 
 Desde la 0.13.4, cada perfil recupera sus propias pestañas la primera vez que lo abres después de actualizar. Puedes abrir Configuración primero. XLZ conserva los ajustes locales y deja el primer intercambio automático con otros equipos para el siguiente ciclo. Guarda el trabajo pendiente: las ventanas de incógnito se descartan y cada sitio decide cuándo caduca tu sesión.
 
-Las versiones 0.12.0 y anteriores requieren una actualización manual cuando haya una nueva versión estable.
+Las versiones 0.12.0 y anteriores requieren una actualización manual. Puedes saltarte versiones intermedias.
 
-Las versiones anteriores usaban firmas del actualizador y sumas SHA-256. Los instaladores carecían de certificado de Windows.
+El actualizador verifica una firma propia de XLZ. El instalador no tiene certificado de Windows. Descárgalo únicamente de las publicaciones oficiales.
 
 ![Información de XLZ Browser en modo oscuro](informacion.png)
 
 ## Antes de usarlo como navegador principal
 
-La 0.13.4 utilizaba **Ungoogled Chromium 159.0.8154.58** por su compatibilidad con Manifest V2. Google Safe Browsing tampoco está disponible.
+La base es **XLZ-Chromium 159.0.8154.112** con compatibilidad con Manifest V2. Google Safe Browsing sigue sin estar disponible.
 
 Puedes seguir las [compilaciones del motor desde las fuentes](https://github.com/KrynexNoxis/XLZ-Chromium/actions/workflows/build-x64.yml). Solo se distribuyen con XLZ después de revisar su compatibilidad y probar la actualización de perfiles.
 
-**Aviso de seguridad (19 de diciembre de 2026).** Google publicó correcciones posteriores en [159.0.8154.107/.108](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) y [159.0.8154.112/.113](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html). La 0.13.4 mantiene el motor anterior. Para operaciones sensibles, utiliza un navegador que incluya los parches recientes.
+Las versiones hasta la 0.13.4 se retiraron por los [parches posteriores de Chromium](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html). Mantén el navegador actualizado.
 
 Las búsquedas se envían al proveedor que elijas. Para comprobar versiones, el navegador consulta la API pública de GitHub. La sincronización viene desactivada. Si la activas, guarda la clave de vinculación fuera de la carpeta compartida: la necesitarás en el segundo equipo.
 

@@ -1,4 +1,4 @@
-# XLZ Browser · 0.14.0 en pruebas
+# XLZ Browser · Pruebas de la 0.14.0
 
 La [compilación x64](https://github.com/KrynexNoxis/XLZ-Chromium/actions/runs/50823524382) procede del commit `a44c4f1c540a12b74c7939bcb248c1388a6855ec`.
 
@@ -10,6 +10,12 @@ La [compilación x64](https://github.com/KrynexNoxis/XLZ-Chromium/actions/runs/5
 | Actualización | Pasaron 12 pruebas Rust y la actualización de laboratorio. Se conservaron 13 archivos de prueba. |
 | Nueva pestaña | El fondo se recuperó al volver a la pestaña y se conservó el texto escrito. |
 
-Con nueve pestañas sin extensiones, ambos motores usaron 11 procesos. La memoria privada comprometida fue de 456–464 MiB en .58 y 464–474 MiB en .112. Con tres extensiones, la memoria residente privada varió entre 536 y 796 MiB en .58 y entre 504 y 795 MiB en .112. Dos mediciones por escenario son insuficientes para afirmar que haya un ahorro.
+## Rendimiento
 
-La [revisión .113 de Chromium](https://chromium.googlesource.com/chromium/src/+/d5259508ce2741a8a95a777bc5322901f84ffbf2) solo cambia `chrome/VERSION` respecto a .112. El candidato sigue pendiente de distribución.
+El módulo inicial de la nueva pestaña pasó de 1 650 021 a unos 309 000 bytes sin comprimir. En las dos páginas de inicio se verificó que el módulo de la imagen original se carga al pasar a una ventana de 2000 píxeles y que se vuelve a la imagen compacta al reducirla a 1366.
+
+En una prueba sintética con 20 000 favoritos y 2500 enlaces ya conocidos, procesar una copia entrante pasó de 18,2 a 3,2 ms de mediana (11 muestras tras dos de calentamiento). La prueba mide la lógica de importación, sin la red ni el cifrado.
+
+En las pruebas iniciales de migración con nueve pestañas sin extensiones, ambos motores usaron 11 procesos. La memoria privada comprometida fue de 456–464 MiB en .58 y 464–474 MiB en .112. Con tres extensiones, la memoria residente privada varió entre 536 y 796 MiB en .58 y entre 504 y 795 MiB en .112. Dos mediciones por escenario son insuficientes para afirmar que haya un ahorro.
+
+La [revisión .113 de Chromium](https://chromium.googlesource.com/chromium/src/+/d5259508ce2741a8a95a777bc5322901f84ffbf2) solo cambia `chrome/VERSION` respecto a .112 en las fuentes públicas.
