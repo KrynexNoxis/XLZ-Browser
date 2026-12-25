@@ -4,10 +4,10 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Descargar para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/latest/download/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Novedades](https://github.com/KrynexNoxis/XLZ-Browser/releases) · [Guía de uso](GUIA.md)
+**[Sitio oficial](https://xlz-browser.pages.dev/)** · [Estado de la descarga](https://xlz-browser.pages.dev/#descargar) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
-> La descarga estable **0.13.4** usa Chromium 159.0.8154.58. Google publicó [correcciones de seguridad posteriores](#antes-de-usarlo-como-navegador-principal). La actualización del motor está en pruebas.
+> **Descargas suspendidas por seguridad.** Retiramos los instaladores hasta la 0.13.4 inclusive porque les faltan [correcciones de Chromium](#antes-de-usarlo-como-navegador-principal). Usa un navegador actualizado mientras probamos la 0.14.0.
 
 ![Nueva pestaña con el reloj, la búsqueda de Google y los accesos directos sobre el fondo del Porsche](vista.jpg)
 
@@ -35,7 +35,7 @@ Si ocultas el fondo, el navegador evita preparar la imagen para mostrarla. Si ed
 
 ## Instalación y actualizaciones
 
-Descarga `Instalar.exe`, ábrelo y elige **Guardar y abrir**. A partir de ahí usa el acceso **XLZ Browser**. Para volver al panel escribe `chrome://settings/#navegador` en la barra de direcciones.
+No hay un instalador estable disponible. Evita las copias de terceros. Si ya usas XLZ, la retirada no afecta a tus perfiles. El actualizador puede mostrar un error de consulta hasta la próxima publicación.
 
 Si vienes de **Navegador local**, elige **Reinstalar**. La aplicación ahora se llama XLZ Browser y usa el icono del ojo. Los perfiles siguen en la misma carpeta.
 
@@ -43,15 +43,15 @@ Si vienes de **Navegador local**, elige **Reinstalar**. La aplicación ahora se 
 
 Desde la 0.13.4, cada perfil recupera sus propias pestañas la primera vez que lo abres después de actualizar. Puedes abrir Configuración primero. XLZ conserva los ajustes locales y deja el primer intercambio automático con otros equipos para el siguiente ciclo. Guarda el trabajo pendiente: las ventanas de incógnito se descartan y cada sitio decide cuándo caduca tu sesión.
 
-Si tienes la 0.12.0 o una anterior, descarga una vez el instalador de arriba, cierra XLZ Browser y elige **Reinstalar**. Se conservan los perfiles. Puedes saltarte versiones intermedias.
+Las versiones 0.12.0 y anteriores requieren una actualización manual cuando haya una nueva versión estable.
 
-El instalador no está firmado con un certificado de Windows. Descárgalo desde las publicaciones de este repositorio. Cada versión incluye la suma SHA-256 para comprobar el archivo.
+Las versiones anteriores usaban firmas del actualizador y sumas SHA-256. Los instaladores carecían de certificado de Windows.
 
 ![Información de XLZ Browser en modo oscuro](informacion.png)
 
 ## Antes de usarlo como navegador principal
 
-La base es **Ungoogled Chromium 159.0.8154.58**. Elegí esa versión por la compatibilidad con Manifest V2. Mantener una versión antigua implica que pueden faltar correcciones de seguridad posteriores. Google Safe Browsing tampoco está disponible. Si vas a visitar sitios de riesgo, ten en cuenta estas limitaciones.
+La 0.13.4 utilizaba **Ungoogled Chromium 159.0.8154.58** por su compatibilidad con Manifest V2. Google Safe Browsing tampoco está disponible.
 
 Puedes seguir las [compilaciones del motor desde las fuentes](https://github.com/KrynexNoxis/XLZ-Chromium/actions/workflows/build-x64.yml). Solo se distribuyen con XLZ después de revisar su compatibilidad y probar la actualización de perfiles.
 

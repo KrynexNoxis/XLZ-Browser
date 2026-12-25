@@ -1,5 +1,7 @@
 # XLZ Browser · Guía de uso
 
+> **Descargas suspendidas por seguridad.** Esta guía documenta las versiones anteriores. No instales copias antiguas. Consulta el [estado de la próxima versión](https://xlz-browser.pages.dev/#descargar).
+
 Google viene seleccionado al configurar el navegador por primera vez, tanto para la barra de direcciones como para la nueva pestaña. Puedes elegir DuckDuckGo. Las actualizaciones conservan la selección anterior.
 
 El lanzador, la sincronización y las ventanas propias se ejecutan en Rust. Chromium conserva las pestañas, barra de direcciones, descargas y páginas de configuración. Cierra todas las ventanas del navegador antes de actualizar.
