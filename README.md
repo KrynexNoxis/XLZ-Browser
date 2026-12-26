@@ -4,14 +4,20 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Descargar XLZ Browser 0.14.1 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.1/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
+**[Descargar XLZ Browser 0.14.2 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.2/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
-> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.1) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.1/SHA256SUMS.txt)
+> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.2) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.2/SHA256SUMS.txt)
 
 ![Nueva pestaña con el reloj, la búsqueda de Google y los accesos directos sobre el fondo del Porsche](vista.jpg)
 
-## Novedades de XLZ Browser 0.14.1
+## Novedades de XLZ Browser 0.14.2
+
+- El único acceso inicial abre el [sitio oficial](https://xlz-browser.pages.dev/). Puedes quitarlo y elegir tus propios sitios. Al actualizar se mantienen tus enlaces personalizados.
+- Al pulsar **Finalizar** se abre **Configurar XLZ Browser**, también al reinstalar. El acceso en el escritorio es opcional.
+- Al desinstalar puedes conservar tus perfiles o borrar los datos locales, incluidas las contraseñas y la clave local de sincronización. Guarda antes la clave fuera de la carpeta de XLZ. Las actualizaciones automáticas conservan los datos y se ejecutan en silencio.
+
+### Mejoras de la 0.14.1
 
 Windows muestra XLZ Browser como nombre de producto en los componentes auxiliares. Antes de publicar cada actualización se comprueban los nombres en Windows, los idiomas y las páginas internas. Los créditos y las licencias conservan la atribución original.
 
@@ -25,7 +31,7 @@ Compilé [XLZ-Chromium 159.0.8154.112 desde las fuentes](https://github.com/Kryn
 
 ## Lo primero que vas a ver
 
-Al abrir una pestaña tienes el reloj, la fecha, el buscador y seis accesos directos. Dejé el fondo que uso en mi PC. Puedes cambiarlo por una foto tuya desde el engranaje, arriba a la derecha. Para editar un acceso, haz clic derecho sobre él. El menú de la izquierda abre las aplicaciones de Proton.
+Al abrir una pestaña tienes el reloj, la fecha, el buscador y el acceso a XLZ Browser. Pulsa **Añadir** para guardar un sitio. Haz clic derecho en un acceso para editarlo o eliminarlo. El engranaje de la esquina superior derecha permite ocultar los accesos y cambiar el fondo. El menú de la izquierda abre las aplicaciones de Proton.
 
 Si ocultas el fondo, el navegador evita preparar la imagen para mostrarla. Si editas los accesos en dos pestañas a la vez, el editor te avisa cuando cambia la lista para que no sobrescribas otro enlace.
 
@@ -41,7 +47,7 @@ Si ocultas el fondo, el navegador evita preparar la imagen para mostrarla. Si ed
 
 ## Instalación y actualizaciones
 
-Descarga `Instalar.exe`, comprueba la suma SHA-256 y elige **Guardar y abrir**. Si ya tienes XLZ, guarda tu trabajo, cierra el navegador y selecciona **Reinstalar**. Para volver al panel escribe `chrome://settings/#navegador`.
+Descarga `Instalar.exe` y comprueba la suma SHA-256. Si ya tienes XLZ, guarda tu trabajo, cierra el navegador y selecciona **Reinstalar**. Pulsa **Finalizar**, revisa tus opciones y elige **Guardar y abrir**. Para volver al asistente usa **Inicio → Configurar XLZ Browser**. El panel del navegador está en `chrome://settings/#navegador`.
 
 Si vienes de **Navegador local**, elige **Reinstalar**. La aplicación ahora se llama XLZ Browser y usa el icono del ojo. Los perfiles siguen en la misma carpeta.
 

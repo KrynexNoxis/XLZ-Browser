@@ -1,20 +1,20 @@
 # XLZ Browser · Guía de uso
 
-> **XLZ Browser 0.14.1 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
+> **XLZ Browser 0.14.2 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
 
 Google viene seleccionado al configurar el navegador por primera vez, tanto para la barra de direcciones como para la nueva pestaña. Puedes elegir DuckDuckGo. Las actualizaciones conservan la selección anterior.
 
 El lanzador, la sincronización y las ventanas propias se ejecutan en Rust. Chromium conserva las pestañas, barra de direcciones, descargas y páginas de configuración. Cierra todas las ventanas del navegador antes de actualizar.
 
-**Nueva pestaña integrada.** Ctrl+T abre una implementación propia de la vista configurada en Fluent New Tab 4.14. Incluye fondo del Porsche, reloj de 24 horas, fecha en español, tema oscuro, menú de Proton y seis accesos. El perfil Google comienza con Google y el privado con DuckDuckGo. Pulsa el icono del buscador para cambiarlo o el engranaje para personalizar la página. Haz clic derecho para editar un acceso o arrástralo para moverlo. Los cambios se guardan localmente.
+**Nueva pestaña integrada.** Ctrl+T abre la página con el fondo del Porsche, reloj, fecha, buscador y menú de Proton. El único acceso inicial es el [sitio de XLZ Browser](https://xlz-browser.pages.dev/). Pulsa **Añadir** para elegir otro sitio. Haz clic derecho para editar o eliminar cualquier acceso y arrástralo para moverlo. Puedes dejarlos vacíos u ocultarlos desde el engranaje. Los enlaces personalizados se conservan al actualizar. El perfil Google comienza con Google y el privado con DuckDuckGo.
 
-El instalador contiene la imagen original y los enlaces predeterminados. Revísalos antes de compartirlo. No incluye la extensión ni su catálogo completo de funciones. Si ya usabas una extensión de nueva pestaña, desactívala en `chrome://extensions` para ver la página integrada.
+Si ya usabas una extensión de nueva pestaña, desactívala en `chrome://extensions` para ver la página integrada.
 
 En perfiles antiguos, Chromium puede impedir el cambio de buscador por preferencias protegidas de una extensión retirada. Si una palabra se abre como `http://palabra`, revisa `chrome://settings/search`. Reinstalar conserva el perfil y sus preferencias. El instalador no corrige registros antiguos automáticamente.
 
-Abre **Instalar.exe** en Windows x64. Es un instalador completo sin descargas adicionales. Instala el programa para el usuario actual en `%LOCALAPPDATA%\Programs\ProyectoNavegador`, crea accesos en Inicio y el escritorio y registra el desinstalador en Aplicaciones instaladas. La carpeta de Documentos es el proyecto de desarrollo, no la instalación. Para llevarlo a otro equipo solo necesitas `Instalar.exe`.
+Abre **Instalar.exe** en Windows x64. El programa se instala en `%LOCALAPPDATA%\Programs\ProyectoNavegador` y aparece en Inicio. Marca la casilla del escritorio si deseas un acceso adicional. Pulsa **Finalizar** para abrir **Configurar XLZ Browser**, revisa las opciones y pulsa **Guardar y abrir**. Si reinstalas, se mostrarán las preferencias del equipo. La actualización automática se completa en silencio.
 
-Si ya usabas una versión de Documentos, cierra sus ventanas y utiliza el nuevo acceso del escritorio. Los perfiles conservan su ubicación; las extensiones cuyo identificador depende de la ruta, como uBlock, pueden necesitar reconfiguración.
+Si ya usabas una versión de Documentos, cierra sus ventanas y utiliza el nuevo acceso de Inicio. Los perfiles conservan su ubicación; las extensiones cuyo identificador depende de la ruta, como uBlock, pueden necesitar reconfiguración.
 
 | Modo | Motor | Buscador inicial | uBlock Origin completo |
 |---|---|---|---|
@@ -25,17 +25,18 @@ La primera opción envía las consultas a Google. La sincronización de Chrome y
 
 ## Uso
 
-Abre **⋮ → Configuración → XLZ Browser** o escribe `chrome://settings/#navegador` en la barra de direcciones. El acceso **Configurar XLZ Browser** también abre esta sección después de la configuración inicial.
+Abre **⋮ → Configuración → XLZ Browser** o escribe `chrome://settings/#navegador` en la barra de direcciones. Para volver al asistente de instalación utiliza **Inicio → Configurar XLZ Browser**.
 
 - Bitwarden y uBlock vienen seleccionados inicialmente. Puedes desmarcarlos y añadir Malwarebytes Browser Guard. Abre Bitwarden desde el icono de extensiones para iniciar sesión. No se importan credenciales.
 - Para cambiar el guardado: **XLZ Browser → Guardar contraseñas en XLZ Browser → Activar** → esperar 5 segundos → **Aceptar**. Puedes desactivarlo desde el mismo panel. Desactivarlo no borra claves ya guardadas.
-- Elige el buscador, los complementos y el ahorro adicional. Pulsa **Guardar cambios** y vuelve a abrir el navegador tras cerrar todas las ventanas. Cada buscador tiene un perfil propio. Volver al anterior recupera sus datos. Usa el acceso del escritorio, no `XLZ Browser.exe`.
+- Elige el buscador, los complementos y el ahorro adicional. Pulsa **Guardar cambios** y vuelve a abrir el navegador tras cerrar todas las ventanas. Cada buscador tiene un perfil propio. Volver al anterior recupera sus datos. Usa el acceso de Inicio o del escritorio.
 - Desde 0.7 las opciones propias funcionan sin extensiones. Bitwarden, uBlock Origin y Malwarebytes son complementos opcionales de terceros. La actualización retira «Servicios internos del navegador».
 - Usa el acceso del navegador para abrir una ventana normal: `Navegador.exe` permanece abierto junto a Chromium y atiende la sección integrada mediante un canal privado de Windows. No hay un puerto de red de control. Al inicializar un buscador o sincronizar pueden aparecer brevemente pestañas internas en segundo plano.
-- Si el lanzador detecta ajustes ilegibles, conserva el archivo como `ajustes.invalido-<id>.bak` en `%LOCALAPPDATA%\ProyectoNavegador` y abre el configurador. El perfil y el historial permanecen en su ubicación.
+- Si el lanzador avisa de que los ajustes son ilegibles, abre **Inicio → Configurar XLZ Browser**. El asistente conserva el archivo como `ajustes.invalido-<id>.bak` en `%LOCALAPPDATA%\ProyectoNavegador`. El perfil y el historial permanecen en su ubicación.
 - **Ahorro de memoria adicional** (activo por defecto): permite compartir procesos entre pestañas del mismo sitio, evita mantener un proceso de renderizado de reserva y reduce la precarga de páginas. Chromium puede liberar cachés al congelar una pestaña. Algunas páginas podrían tardar más en abrirse. Si lo prefieres, desactiva el ahorro en el configurador y reinicia desde el acceso local. La suspensión de pestañas y sus excepciones se gestionan en `chrome://settings/performance`.
 - El navegador mantiene procesos separados para sitios, gráficos y extensiones. Puedes consultar su consumo con **Mayús + Esc**. Si tienes varias pestañas de inicio abiertas, cada una retira el fondo tras 15 segundos en segundo plano y lo restaura al volver, sin borrar la búsqueda que estabas escribiendo.
-- Abre otra vez `Instalar.exe` para **Reinstalar** o **Desinstalar**. También puedes desinstalar desde Configuración → Aplicaciones. Se conservan los datos de `%LOCALAPPDATA%\ProyectoNavegador`, incluida la vinculación. Si vas a dejar de usar el equipo, desvincúlalo antes.
+- Cierra XLZ y su configurador. Abre `Instalar.exe` para **Reinstalar** o **Desinstalar**. También puedes desinstalar desde Configuración → Aplicaciones. **Conservar mis datos** mantiene perfiles y vinculación. **Eliminar mis datos locales** borra toda la carpeta `%LOCALAPPDATA%\ProyectoNavegador`, incluidos favoritos, historial, sesiones, contraseñas guardadas, ajustes y clave de sincronización. Guarda antes la clave fuera de esa carpeta. Las copias externas permanecen en su ubicación. Si dejas de usar el equipo, revoca también los permisos del proveedor.
+- La elección de datos está disponible en el desinstalador de la **0.14.2**. Si aún tienes la 0.14.1 o una anterior, **Desinstalar** ejecuta el desinstalador antiguo. Para disponer de la limpieza completa, elige primero **Reinstalar** con la nueva versión.
 
 ## Instalar desde Chrome Web Store
 

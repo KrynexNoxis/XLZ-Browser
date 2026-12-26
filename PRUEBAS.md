@@ -1,4 +1,17 @@
-# XLZ Browser · Pruebas de la 0.14.1
+# XLZ Browser · Pruebas de la 0.14.2
+
+| Prueba en Windows x64 con datos temporales | Resultado |
+| --- | --- |
+| Nueva pestaña | En las dos páginas de inicio se comprobó el enlace oficial, la edición, la eliminación y el respeto a listas vacías o personalizadas. |
+| Migración desde la 0.14.1 | Google y DuckDuckGo recuperaron dos pestañas por perfil, cookies de prueba, favoritos, ajustes, accesos añadidos y almacenamiento local. |
+| Instalación y reinstalación | El asistente se abrió al pulsar **Finalizar** en ambos casos. Se probó el acceso de escritorio activado y desactivado. |
+| Actualización | La actualización esperó al cierre. Se conservaron los hashes de 23 archivos de prueba al reinstalar, conservar perfiles y actualizar en silencio. |
+| Desinstalación | Se probaron la cancelación, la conservación y la eliminación local. Al limpiar se preservaron los archivos de una carpeta externa enlazada. |
+| Compatibilidad | Pasaron 12 pruebas Rust, la comprobación de marca en 50 idiomas y cinco páginas internas, y el bloqueo de una petición publicitaria con uBlock Origin completo. |
+
+Las pruebas de instalación usaron una variante de laboratorio con rutas aisladas. Cada sitio decide cuándo caduca la sesión de una cuenta.
+
+## Pruebas de la 0.14.1
 
 Se verificaron los nombres de producto de los componentes de Windows, las etiquetas de 50 idiomas y cinco páginas internas. Una prueba con un auxiliar de la versión anterior comprobó que la publicación se detiene si reaparece el nombre antiguo del producto. Los créditos, las licencias y los identificadores técnicos del motor se conservan.
 
