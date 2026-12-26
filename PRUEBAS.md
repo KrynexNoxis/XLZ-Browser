@@ -1,4 +1,10 @@
-# XLZ Browser · Pruebas de la 0.14.0
+# XLZ Browser · Pruebas de la 0.14.1
+
+Se verificaron los nombres de producto de los componentes de Windows, las etiquetas de 50 idiomas y cinco páginas internas. Una prueba con un auxiliar de la versión anterior comprobó que la publicación se detiene si reaparece el nombre antiguo del producto. Los créditos, las licencias y los identificadores técnicos del motor se conservan.
+
+Al pasar de la 0.14.0 a la 0.14.1, los dos perfiles de prueba recuperaron pestañas, cookies persistentes, favoritos, ajustes y almacenamiento local. Las páginas pueden solicitar un nuevo inicio de sesión cuando caducan las cookies o se revoca el acceso. Se verificó el bloqueo de una petición publicitaria mediante uBlock Origin.
+
+## Pruebas de la 0.14.0
 
 La [compilación x64](https://github.com/KrynexNoxis/XLZ-Chromium/actions/runs/50823524382) procede del commit `a44c4f1c540a12b74c7939bcb248c1388a6855ec`.
 

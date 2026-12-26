@@ -4,14 +4,18 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Descargar XLZ Browser 0.14.0 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.0/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
+**[Descargar XLZ Browser 0.14.1 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.1/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
-> **Actualiza si tienes la 0.13.4 o una anterior.** La 0.14.0 incorpora un motor más reciente y conserva los perfiles. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.0) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.0/SHA256SUMS.txt)
+> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.1) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.1/SHA256SUMS.txt)
 
 ![Nueva pestaña con el reloj, la búsqueda de Google y los accesos directos sobre el fondo del Porsche](vista.jpg)
 
-## Novedades de XLZ Browser 0.14.0
+## Novedades de XLZ Browser 0.14.1
+
+Windows muestra XLZ Browser como nombre de producto en los componentes auxiliares. Antes de publicar cada actualización se comprueban los nombres en Windows, los idiomas y las páginas internas. Los créditos y las licencias conservan la atribución original.
+
+### Mejoras de la 0.14.0
 
 La nueva pestaña carga el fondo 4K solo cuando la pantalla lo necesita. El menú de Proton prepara sus accesos al abrirlo. La sincronización evita volver a leer el árbol de favoritos si ya conoce todos los enlaces del otro equipo.
 

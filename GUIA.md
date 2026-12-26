@@ -1,6 +1,6 @@
 # XLZ Browser · Guía de uso
 
-> **XLZ Browser 0.14.0 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
+> **XLZ Browser 0.14.1 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
 
 Google viene seleccionado al configurar el navegador por primera vez, tanto para la barra de direcciones como para la nueva pestaña. Puedes elegir DuckDuckGo. Las actualizaciones conservan la selección anterior.
 
