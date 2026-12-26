@@ -4,14 +4,20 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Descargar XLZ Browser 0.14.2 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.2/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
+**[Descargar XLZ Browser 0.14.3 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.3/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
-> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.2) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.2/SHA256SUMS.txt)
+> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.3) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.3/SHA256SUMS.txt)
 
 ![Nueva pestaña con el reloj, la búsqueda de Google y los accesos directos sobre el fondo del Porsche](vista.jpg)
 
-## Novedades de XLZ Browser 0.14.2
+## Novedades de XLZ Browser 0.14.3
+
+Vuelve el asistente clásico. Elige Google o DuckDuckGo y activa las extensiones y el ahorro de memoria con los interruptores. **Esc** o **×** cierran la ventana sin guardar los cambios. Si usas la actualización automática, puedes ver el asistente desde **Inicio → Configurar XLZ Browser**.
+
+![Asistente clásico de XLZ Browser con Google seleccionado](asistente.png)
+
+### Mejoras de la 0.14.2
 
 - El único acceso inicial abre el [sitio oficial](https://xlz-browser.pages.dev/). Puedes quitarlo y elegir tus propios sitios. Al actualizar se mantienen tus enlaces personalizados.
 - Al pulsar **Finalizar** se abre **Configurar XLZ Browser**, también al reinstalar. El acceso en el escritorio es opcional.
@@ -47,7 +53,7 @@ Si ocultas el fondo, el navegador evita preparar la imagen para mostrarla. Si ed
 
 ## Instalación y actualizaciones
 
-Descarga `Instalar.exe` y comprueba la suma SHA-256. Si ya tienes XLZ, guarda tu trabajo, cierra el navegador y selecciona **Reinstalar**. Pulsa **Finalizar**, revisa tus opciones y elige **Guardar y abrir**. Para volver al asistente usa **Inicio → Configurar XLZ Browser**. El panel del navegador está en `chrome://settings/#navegador`.
+Descarga `Instalar.exe` y comprueba la suma SHA-256. Si ya tienes XLZ, guarda tu trabajo, cierra el navegador y selecciona **Reinstalar**. Pulsa **Finalizar**, revisa tus opciones y elige **Empezar a navegar** o, si ya tenías ajustes, **Guardar y abrir**. El panel del navegador está en `chrome://settings/#navegador`.
 
 Si vienes de **Navegador local**, elige **Reinstalar**. La aplicación ahora se llama XLZ Browser y usa el icono del ojo. Los perfiles siguen en la misma carpeta.
 

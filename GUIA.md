@@ -1,6 +1,6 @@
 # XLZ Browser · Guía de uso
 
-> **XLZ Browser 0.14.2 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
+> **XLZ Browser 0.14.3 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
 
 Google viene seleccionado al configurar el navegador por primera vez, tanto para la barra de direcciones como para la nueva pestaña. Puedes elegir DuckDuckGo. Las actualizaciones conservan la selección anterior.
 
@@ -12,7 +12,7 @@ Si ya usabas una extensión de nueva pestaña, desactívala en `chrome://extensi
 
 En perfiles antiguos, Chromium puede impedir el cambio de buscador por preferencias protegidas de una extensión retirada. Si una palabra se abre como `http://palabra`, revisa `chrome://settings/search`. Reinstalar conserva el perfil y sus preferencias. El instalador no corrige registros antiguos automáticamente.
 
-Abre **Instalar.exe** en Windows x64. El programa se instala en `%LOCALAPPDATA%\Programs\ProyectoNavegador` y aparece en Inicio. Marca la casilla del escritorio si deseas un acceso adicional. Pulsa **Finalizar** para abrir **Configurar XLZ Browser**, revisa las opciones y pulsa **Guardar y abrir**. Si reinstalas, se mostrarán las preferencias del equipo. La actualización automática se completa en silencio.
+Abre **Instalar.exe** en Windows x64. El programa se instala en `%LOCALAPPDATA%\Programs\ProyectoNavegador` y aparece en Inicio. Marca la casilla del escritorio si deseas un acceso adicional. Pulsa **Finalizar** para abrir **Configurar XLZ Browser**. Elige el buscador, revisa los interruptores y pulsa **Empezar a navegar**. Si reinstalas con ajustes previos, verás tus preferencias y el botón **Guardar y abrir**. La actualización automática se completa en silencio.
 
 Si ya usabas una versión de Documentos, cierra sus ventanas y utiliza el nuevo acceso de Inicio. Los perfiles conservan su ubicación; las extensiones cuyo identificador depende de la ruta, como uBlock, pueden necesitar reconfiguración.
 

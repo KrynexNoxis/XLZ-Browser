@@ -1,4 +1,12 @@
-# XLZ Browser · Pruebas de la 0.14.2
+# XLZ Browser · Pruebas de la 0.14.3
+
+En Windows x64 se comprobó que el asistente clásico se abre tras **Finalizar** al instalar y reinstalar. Se probaron los interruptores, el cambio de buscador, el cierre sin guardar y el inicio del navegador. Se verificó la navegación con teclado con escalas simuladas del 100 %, 125 %, 150 % y 200 % en una pantalla.
+
+La instalación de laboratorio conservó 23 archivos de prueba. Al pasar de la 0.14.2 a la 0.14.3, Google y DuckDuckGo recuperaron dos pestañas por perfil, cookies de prueba, favoritos, ajustes, accesos personalizados y almacenamiento local. La actualización silenciosa no abrió el asistente.
+
+Pasaron 12 pruebas de Rust, la actualización con una sesión activa y la comprobación de marca en 50 idiomas y cinco páginas internas. uBlock Origin completo bloqueó una solicitud de publicidad. No se probó la vinculación a una cuenta remota ni el uso de varios monitores.
+
+## Pruebas de la 0.14.2
 
 | Prueba en Windows x64 con datos temporales | Resultado |
 | --- | --- |
