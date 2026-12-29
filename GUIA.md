@@ -1,6 +1,6 @@
 # XLZ Browser · Guía de uso
 
-> **XLZ Browser 0.14.3 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
+> **XLZ Browser 0.14.4 para Windows x64.** [Descarga oficial](https://xlz-browser.pages.dev/#descargar). Si tienes la 0.13.4 o una anterior, actualiza para recibir el nuevo motor.
 
 Google viene seleccionado al configurar el navegador por primera vez, tanto para la barra de direcciones como para la nueva pestaña. Puedes elegir DuckDuckGo. Las actualizaciones conservan la selección anterior.
 
@@ -58,7 +58,7 @@ El motor también puede mostrar solicitudes de instalación desde otras páginas
    - **Nextcloud:** indica la dirección HTTPS del servidor (incluida su subcarpeta si existe) o la URL WebDAV que muestra Archivos, tu usuario y una contraseña de aplicación de Ajustes personales → Seguridad. Pulsa **Vincular equipo**. No requiere cliente de escritorio.
    - **Carpeta:** elige una carpeta que ambos equipos compartan mediante OneDrive, Dropbox o red. Se crea `Navegador-Sync` dentro. Pulsa **Vincular equipo**.
 3. Reinicia el navegador del primer equipo y espera al primer intercambio. En el segundo selecciona el mismo proveedor y cuenta o la misma carpeta **padre**. Antes de conectar sustituye la clave generada por la del primer equipo. En Nextcloud puedes usar una contraseña de aplicación distinta para cada dispositivo. Usa el mismo buscador para acceder al mismo perfil.
-4. El intercambio se realiza al iniciar y cada 15 minutos con el navegador abierto. En el primer arranque de cada perfil tras actualizar, XLZ espera al siguiente ciclo para respetar los ajustes locales. En **Configuración → XLZ Browser** puedes ver el estado y pulsar **Sincronizar ahora**.
+4. El intercambio se realiza al iniciar y cada 15 minutos con el navegador abierto. En el primer arranque de cada perfil tras actualizar, XLZ espera al siguiente ciclo para respetar los ajustes locales. Desde la 0.14.4, si la copia recibida coincide con la que ya importaste, XLZ puede omitir la apertura de Favoritos en segundo plano. Sigue descargando y verificando la copia cifrada. En **Configuración → XLZ Browser** puedes ver el estado y pulsar **Sincronizar ahora**.
 5. Elige **No sincronizar** aquí o en la ventana de vinculación para usar solo este equipo. Si hay una cuenta vinculada, se pausan los nuevos intercambios hasta pulsar **Reanudar sincronización**. Se conserva la clave. Una transferencia ya iniciada puede terminar.
 6. Para quitar la vinculación, pulsa **Administrar vinculación → Desvincular este equipo** y reinicia. Esto no borra los archivos compartidos. Si quieres retirar el acceso remoto, revoca también el permiso de rclone en Google o la contraseña de aplicación en Nextcloud.
 

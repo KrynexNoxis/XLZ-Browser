@@ -4,14 +4,22 @@
 
 Quería seguir usando las extensiones de Chromium, mantener uBlock Origin completo y poder pasar mis favoritos de un PC a otro sin depender de una cuenta de Chrome. De ahí salió este navegador para Windows.
 
-**[Descargar XLZ Browser 0.14.3 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.3/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
+**[Descargar XLZ Browser 0.14.4 para Windows x64](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.4/Instalar.exe)** · [Sitio oficial](https://xlz-browser.pages.dev/) · [Guía de uso](GUIA.md)
 
 > [!IMPORTANT]
-> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.3) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.3/SHA256SUMS.txt)
+> **Si ya usas XLZ Browser**, abre Configuración → XLZ Browser → Buscar actualizaciones. [Novedades y firma](https://github.com/KrynexNoxis/XLZ-Browser/releases/tag/v0.14.4) · [Suma SHA-256](https://github.com/KrynexNoxis/XLZ-Browser/releases/download/v0.14.4/SHA256SUMS.txt)
 
 ![Nueva pestaña con el reloj, la búsqueda de Google y los accesos directos sobre el fondo del Porsche](vista.jpg)
 
-## Novedades de XLZ Browser 0.14.3
+## Novedades de XLZ Browser 0.14.4
+
+- **Nueva pestaña.** XLZ muestra el fondo compacto mientras prepara la foto 4K. En la prueba a 2560 × 1440, el tiempo hasta comprobar que la foto estaba lista bajó de 206 a 109 ms.
+- **uBlock Origin completo.** Al preparar las 12 listas incluidas, el índice se copió 32 veces frente a las 119 de la versión anterior. Se mantuvieron las reglas y el bloqueo de la petición de prueba.
+- **Sincronización.** XLZ sigue verificando las copias cifradas de tus otros equipos y evita importar otra vez los favoritos cuando los datos coinciden.
+
+Se conservan el asistente clásico y los perfiles independientes de Google y DuckDuckGo. Consulta [cómo se hicieron las pruebas](PRUEBAS.md) y qué datos se recuperaron al actualizar.
+
+### Mejoras de la 0.14.3
 
 Vuelve el asistente clásico. Elige Google o DuckDuckGo y activa las extensiones y el ahorro de memoria con los interruptores. **Esc** o **×** cierran la ventana sin guardar los cambios. Si usas la actualización automática, puedes ver el asistente desde **Inicio → Configurar XLZ Browser**.
 
