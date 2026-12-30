@@ -77,6 +77,8 @@ El actualizador verifica una firma propia de XLZ. El instalador no tiene certifi
 
 ## Antes de usarlo como navegador principal
 
+[Política de privacidad](PRIVACIDAD.md) · [Soporte](https://github.com/KrynexNoxis/XLZ-Browser/issues)
+
 La base es **XLZ-Chromium 159.0.8154.112** con compatibilidad con Manifest V2. Google Safe Browsing sigue sin estar disponible.
 
 Puedes seguir las [compilaciones del motor desde las fuentes](https://github.com/KrynexNoxis/XLZ-Chromium/actions/workflows/build-x64.yml). Solo se distribuyen con XLZ después de revisar su compatibilidad y probar la actualización de perfiles.
